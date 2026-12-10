@@ -44,7 +44,7 @@ To create a 3D model from the given drawing and cut the solid model.
 
 **OUTPUT:**
 
-<img width="975" height="565" alt="WhatsApp Image 2026-12-02 at 10 20 01 PM (1)" src="https://github.com/user-attachments/assets/e9123979-5bf8-4880-8dc3-1d65adcec201" />
+<img width="1432" height="740" alt="Screenshot 2026-12-10 084844" src="https://github.com/user-attachments/assets/be3d2fc1-b3e1-4edd-b884-18a2cc3828e1" />
 
 
 **RESULT:**
